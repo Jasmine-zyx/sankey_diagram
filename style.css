@@ -1,0 +1,39 @@
+/* 全局样式重置 */
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #faf6f0;
+}
+
+/* 图表容器 */
+#main { 
+    width: 95%; 
+    height: 95vh; 
+    margin: 10px auto; 
+}
+
+/* 自定义悬浮窗样式 */
+#customTip {
+    position: absolute;
+    display: none;
+    background: #fff;
+    border: 1px solid #D2B48C;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    pointer-events: none;
+    z-index: 9999;
+    max-width: 280px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+#customTip img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
